@@ -361,11 +361,11 @@ const schema = [
       },
       {
         "id": "types_buildings_covered",
-        "question_text": "What types of buildings does your study assess?",
-        "csv_label": "Types of buildings covered:",
+        "question_text": "What building use types does your study assess?",
+        "csv_label": "Covered use types:",
         "type": "select",
         "options": [
-          "all",
+          "residential and non-residential",
           "residential",
           "non-residential",
           "other"
@@ -380,7 +380,7 @@ const schema = [
       },
       {
         "id": "Types_buildings_excluded",
-        "question_text": "Are there any types of buildings that you actively exclude?",
+        "question_text": "Are there any parts of the stock that you actively exclude?",
         "csv_label": "Types of buildings excluded:",
         "type": "multiselect",
         "options": [
@@ -873,15 +873,15 @@ const schema = [
     "code": "GE",
     "questions": [
       {
-        "id": "sensitivity",
-        "question_text": "Did you conduct a sensitivity analysis? Please shortly explain to which variables or assumptions the model is the most sensitive and shortly reflect on that.",
-        "csv_label": "Sensitivity:",
+        "id": "sensitivity_uncertainty",
+        "question_text": "Did you conduct a sensitivity or uncertainty analysis? Please shortly explain to which variables or assumptions the model is the most sensitive and shortly reflect on that.",
+        "csv_label": "Sensitivity/Uncertainty:",
         "type": "textarea",
         "options": [],
         "has_other": false,
         "required": true,
-        "info_text": "This can just be a short reflection, if a report or paper conatins more information on this, please note where this information can be found.",
-        "info_html": "<p>This can just be a short reflection, if a report or paper conatins more information on this, please note where this information can be found.</p>",
+        "info_text": "If results have been compared to other studies, please briefly report on the magnitude of the difference and for any sensitivity analysis report on the variation of results and the key contributing factors. If a report or paper conatins more information on this, please note where this information can be found.",
+        "info_html": "<p>If results have been compared to other studies, please briefly report on the magnitude of the difference and for any sensitivity analysis report on the variation of results and the key contributing factors. If a report or paper conatins more information on this, please note where this information can be found.</p>",
         "info_image": null,
         "depends_on": null,
         "depends_value": null
